@@ -1,0 +1,47 @@
+* {
+    font-family: "Poppins";
+}
+
+nav {
+    background-color: beige;
+    padding: 10px;
+}
+
+nav p {
+    display: inline;
+    margin-right: 100px;
+    font-size: 30px;
+    font-weight: bold;
+}
+
+nav a {
+    margin-right: 50px;
+    text-decoration: none;
+    font-size: 25px;
+}
+
+section {
+    background-color: beige;
+    padding: 10px;
+    margin-top: 20px;
+}
+
+section h2 {
+    font-size: 35px;
+}
+
+#about p {
+    font-size: 30px;
+    display: inline;
+}
+#about img {
+    border-radius: 50%;
+}
+
+section dl {
+    font-size: 25px;
+}
+section dl dt {
+    font-weight: bold;
+    margin-top: 10px;
+}
